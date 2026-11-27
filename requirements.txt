@@ -1,8 +1,7 @@
 discord.py>=2.4.0
-audioop-lts;python_version >= "3.13"
 google-genai
 openai
 Flask
 python-dotenv
 gunicorn
-
+aiosqlite
