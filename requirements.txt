@@ -4,4 +4,3 @@ openai
 Flask
 python-dotenv
 gunicorn
-aiosqlite
