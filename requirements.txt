@@ -1,6 +1,8 @@
 discord.py>=2.4.0
-audioop-lts; python_version >= "3.13"
+audioop-lts;python_version >= "3.13"
 google-genai
 openai
-flask
+Flask
 python-dotenv
+gunicorn
+
