@@ -348,3 +348,6 @@ class AI(commands.Cog):
 async def setup(bot: commands.Bot):
     """CogをBotに登録する"""
     await bot.add_cog(AI(bot))
+# ai.py の一番最後にこれを追加するんだにゃ！
+async def setup(bot):
+    await bot.add_cog(AI(bot))
